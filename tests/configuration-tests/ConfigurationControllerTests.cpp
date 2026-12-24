@@ -32,7 +32,7 @@ namespace {
       protected:
         size_t writeImpl(const uint8_t* data, size_t size) override {
             outgoingBytes.insert(outgoingBytes.end(), data, data + size);
-            return true;
+            return size;
         }
 
         size_t availableImpl() override {

@@ -23,7 +23,7 @@ include(FetchContent)
 FetchContent_Declare(
     IntegralCoreUtilities
     GIT_REPOSITORY https://github.com/IntegralMotions/IntegralCoreUtilities.git
-    GIT_TAG        v0.2.2
+    GIT_TAG        v0.3.1
     GIT_SHALLOW    TRUE
 )
 FetchContent_MakeAvailable(IntegralCoreUtilities)
@@ -31,8 +31,7 @@ FetchContent_MakeAvailable(IntegralCoreUtilities)
 FetchContent_Declare(
     IntegralCommunication
     GIT_REPOSITORY https://github.com/IntegralMotions/IntegralCommunication.git
-    GIT_TAG        v1.2.0
-    GIT_SHALLOW    TRUE
+    GIT_TAG        8a70990df7940f18e9803d85b6f9e710e84f3c62
 )
 FetchContent_MakeAvailable(IntegralCommunication)
 

@@ -29,6 +29,16 @@ class ConfigurationController {
     bool write(const T& serializable);
     void loop();
 
+    /**
+     * @brief Discards undecoded requests after the transport ends its session.
+     *
+     * Discard stale transport bytes separately. Call this from the same
+     * context as loop(), before processing requests for the next session.
+     */
+    void resetReceive() noexcept {
+        _communication.resetReceive();
+    }
+
   private:
     ConfigurationController(Communication& comm);
     ~ConfigurationController() = default;
